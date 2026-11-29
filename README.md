@@ -85,6 +85,3 @@ See **[Module 0](module-0/)** for the full step-by-step setup.
 
 ---
 
-<p align="center">
-  Built by <a href="https://github.com/LondheShubham153">Shubham Londhe</a> for the <a href="https://www.youtube.com/@TrainWithShubham">TrainWithShubham</a> community
-</p>
