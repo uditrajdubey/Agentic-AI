@@ -10,8 +10,7 @@
 
 > Build AI agents that automate real DevOps infrastructure tasks — from kubectl error explanations to a self-healing Kubernetes system.
 
-A 2-day hands-on course by [Shubham Londhe](https://github.com/LondheShubham153) / [TrainWithShubham](https://www.youtube.com/@TrainWithShubham)
-
+A 2-day hands-on course by Udit
 ---
 
 ## The Journey
